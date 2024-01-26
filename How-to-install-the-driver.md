@@ -2,7 +2,7 @@
 
 _Tested in MacOS in Sonoma_
 
-1. Disable SIP (skip kext sign check) in opencore N`VRAM->add: csr-active-config = 01000000`
+1. Disable SIP (skip kext sign check) in opencore `NVRAM>7C436110-AB2A-4BBB-A880-FE41995C9F82>csr-active-config = 01000000`  
     * Clear NVRAM
 2. `sudo cp -r PCIAudioDriver.kext /Library/Extensions/`
     * Grant app permission in Settings>Privacy & Security

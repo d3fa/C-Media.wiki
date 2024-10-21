@@ -1,4 +1,4 @@
-# Tested in MacOS in Sequoia and older
+Tested in MacOS in Sequoia and older
 
 * Disable SIP (skip kext sign check) in opencore NVRAM>csr-active-config = 01000000. Save->Reboot
 * Clear NVRAM
